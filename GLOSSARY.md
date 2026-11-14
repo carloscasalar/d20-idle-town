@@ -51,7 +51,7 @@ A **Being** whose **Actions** head to pillage, killing and stealing. Most have a
 _Avoid_: Creature (in prose; the combat engine's word for anything that fights)
 
 **Horde**:
-A **Group** of **Monsters**, led by its **Boss**. When its Boss falls, each Member's own needs decide whether it flees, follows a new Boss or stays.
+A **Group** of **Monsters**, led by its **Boss**. When its Boss falls in a **Fight**, the Horde fights on, and if any of it survives it chooses a new Boss afterwards.
 _Avoid_: Warband, Pack
 
 **Boss**:
