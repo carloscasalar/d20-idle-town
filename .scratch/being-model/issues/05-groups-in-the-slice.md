@@ -43,3 +43,4 @@ Decisions while working the ticket (folded into the Answer on resolution):
       - A Party of 3 or fewer may hire a Member or merge with another broken Party of 3 or fewer.
 
     These belong with the Company roster, which the map keeps out of scope, and the slice tells one story, the Contract.
+16. **Death ends membership at once, and the Group keeps what the dead Member carried.** By a rule of the world, a dead Being is no longer a Member. It stops voting, its Needs stop folding into the Group's, and it no longer counts in the Group's size for shares. Its pack passes straight to the Group, so the survivors keep their fallen companion's potions.

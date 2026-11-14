@@ -91,7 +91,7 @@ A **Group** of **Folks** and named **Beings** drawn together by a shared interes
 _Avoid_: Guild (one kind of Faction), Party (that is adventurers), Estate
 
 **Member**:
-A **Being** that belongs to a **Group**. It keeps its own **Mind** and may break off from the Group's **Plan**, but it joins or leaves only by an explicit **Action** (join, leave, expel). A Being may be a Member of several Groups, such as a **Worker** of a **Business** who is also in a **Faction**.
+A **Being** that belongs to a **Group**. It keeps its own **Mind** and may break off from the Group's **Plan**, but it joins or leaves only by an explicit **Action** (join, leave, expel), or by dying. A Being may be a Member of several Groups, such as a **Worker** of a **Business** who is also in a **Faction**.
 _Avoid_: Child, Part
 
 **Grievance**:
@@ -251,6 +251,8 @@ The squares a creature controls on the battlefield. In the 2024 rules a Huge cre
 - A **Party** takes its **Long rest** in an inn, or under the open sky when there is no room.
 - An **Action** that lasts several **Ticks**, such as travelling a stretch of **Road** or a **Long rest**, is taken one tick at a time. Its progress is the Being's own state, such as where it stands on the Road, so breaking off leaves the Being where it is.
 - A **Long rest** broken by any other **Action** starts over; the hours rested before count as a **Short rest**.
+- A **Member** that dies stops being one at once, and what it carried passes to its **Group**.
+- A **Member** that leaves its **Group** takes what it carries and its share of the Group's **Purse**: the Purse divided by the number of Members, rounded down.
 
 ### Current game
 
