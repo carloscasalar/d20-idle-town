@@ -29,6 +29,7 @@ A `PRD.md` in this directory for the first vertical slice of the new core descri
 
 - Whether the slice needs balance targets at all, or only behaviour that reads as plausible.
 - Performance: how many Beings a Tick can afford, and how often Minds are consulted in practice.
+- Where a leader Contest sits in time: before the first Tick (which Tick seeds the Group's stream), after a Fight for a new Boss, and in town when a Party's leader leaves; none is yet a phase of Tick settlement ([Groups in the slice](issues/05-groups-in-the-slice.md)).
 
 ## Out of scope
 
