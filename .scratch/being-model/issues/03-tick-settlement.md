@@ -31,7 +31,7 @@ The world settles a Tick in fixed phases. In every phase, Beings, Owners and Thi
     - A lasting Action still in progress leaves the Plan at that step.
     - A failure, whether refused, contest-lost or impossible, is kept for the Mind at the start of the next Tick.
 
-Within one Tick a Being's Mind is consulted at most twice: once in Decide and once as an Owner in Requests. Nothing in settlement consults a Mind again. What settlement changes reaches each Mind in the next Tick, as a failed step or as Knowledge.
+Within one Tick a Being's Mind is consulted at most once in Decide, once for each Group that asks its vote (also in Decide), and once as an Owner in Requests. The vote was added by [Groups in the slice](05-groups-in-the-slice.md). Nothing in settlement consults a Mind again. What settlement changes reaches each Mind in the next Tick, as a failed step or as Knowledge.
 
 Prototype: [tick-settlement.html](../prototypes/tick-settlement.html), a throwaway file. Its walkthroughs show every phase. Its Q5 defaults to resuming a broken rest, which decision 5 replaces.
 

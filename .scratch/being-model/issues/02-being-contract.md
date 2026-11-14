@@ -30,7 +30,8 @@ type Question =                   // one way in; kinds will grow
   | { kind: 'what-next'; why: 'no-plan' | 'plan-finished' | 'need-gone' | 'step-failed' | 'news' | 'resolve-met';
       failure?: Failure; metBy?: Need; plan?: Plan }
   | { kind: 'requests'; requests: Request[] }       // as Owner
-  // later: a Group asking a Member's view (Groups in the slice), a decision point between Rounds (Fight as a Thing)
+  | { kind: 'vote'; group: BeingId; options: Decision[] }   // a Group asks a Member's pick (Groups in the slice)
+  // later: a decision point between Rounds (Fight as a Thing)
 type Failure = { action: Action; how: 'refused' | 'contest-lost' | 'impossible'; why: string }
 
 type Decision = { reason: Reason } & (
@@ -61,6 +62,8 @@ Each of these breaks the contract and fails the run at once:
 Prototype: [being-contract.html](../prototypes/being-contract.html), a throwaway file. It predates decisions 1, 1b, 2, 8b and 9: it uses 0–100, a strict "above" check, separate `decide`/`answer` methods, no watched Things and no `about`.
 
 The glossary (Need, Urgency, Plan, Resolve, Tick) and ADR 0002's list of reasons to consult a Mind were updated to match.
+
+Amended by [Groups in the slice](05-groups-in-the-slice.md): Question gains `vote`, and Decision gains `follow` (`{ kind: 'follow'; group; resolve }`, a Plan with no steps of its own, carried by the Group's Actions) and `pick` (`{ kind: 'pick'; option }`, the answer to a vote). A pick outside the options breaks the contract.
 
 ## Comments
 

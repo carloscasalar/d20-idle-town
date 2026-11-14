@@ -1,12 +1,85 @@
 # Groups in the slice
 
 Type: grilling
-Status: claimed
+Status: resolved
 Blocked by: 01, 02
 
 ## Question
 
 How do the slice's Groups work? Decide how a Party's and a Horde's Nature combine their Members' Needs with their own, how the Group's Mind governs (a Party's way of deciding, a Horde following its Boss), which check the Contest for Boss uses when Monsters tie on challenge rating, when a Member breaks off from the Group's Plan, what join and leave Actions the slice needs, and what each Member does when a Horde's Boss falls.
+
+## Answer
+
+The slice's Groups are its Parties and Hordes, plus the apothecary Business and the placeholder Town. They work as below. The numbered decisions under Comments give the reason for each. Decisions 10 and 11 were replaced by decision 12.
+
+**Acting as one**
+
+- A Group acts as one. Its Mind commits to a Plan, and each step is one Action, gathered for the Group as a whole: one trip, one request, one Long rest. That Action carries every Member following the Group, so each moves, rests or heals with it. A following Member takes no Action of its own. A Member acting alone has its Action gathered on its own (decision 1).
+- A following Member holds a `follow` Plan with no steps of its own and its own Resolve (decision 2).
+
+**Governing**
+
+- How a Group governs is its Mind's strategy, drawn from an open registry of Group Minds. The slice ships two:
+  - `leader` takes its leader's pick.
+  - `majority` counts every following Member's pick, and a tie goes to the leader's.
+
+  Choosing the strategy is a Group's first decision when it forms. In the slice, configuration names it. A Party defaults to `majority`. A Horde uses `leader`, with its Boss as leader. The Business uses `leader`, with its Proprietor as leader, named by configuration and the only Member it has. The placeholder Town keeps its fixed Mind (decisions 3 and 19).
+- Each Party and Horde forms before the first Tick and chooses its leader by a Contest. Each candidate rolls its own best skill, the one where its bonus is highest (Persuasion for a bard, Athletics for a fighter). Candidates roll from the Group's own dice stream (run seed, Tick, Group id) in id order, and a tie rerolls. In a Party every Member enters. In a Horde only the Monsters with the highest challenge rating enter, and the winner is its Boss. The Contest runs again when a Party's leader dies or leaves (decisions 4–6).
+- To decide, a Group's Mind drafts a few candidate Decisions from the Group's Needs and asks the Members its strategy consults, with a `vote` Question carrying those options. Each Member picks one by reading its own Needs and Knowledge, and gives a Reason (decision 7).
+- Each vote is a consultation of its own. It runs in Decide while the Group is consulted, in id order, and gets its own Journal entry under the Member's id, with the Member's next consultation number. A Mind is consulted in a Tick at most once in Decide, once for each Group that asks its vote, and once as an Owner (decision 8).
+
+**Needs**
+
+- A Group's Nature runs its own rules and lifts every following Member's Needs. Needs of the same kind about the same Thing fold into one Group Need at the highest Urgency among them (decision 9).
+
+**Following, grievance and leaving**
+
+- Outside the town a Member always follows, even when it disagrees, and its follow Resolve is not checked. A Need at 20 is still not put off: folded at 20, it makes the Group reconsider. In town the follow Resolve is checked as usual (decision 12).
+- A lost vote adds to the Member's grievance when its pick served a Need at or above its follow Resolve. The grievance keeps the Reason the Member gave. When the Group's Plan ends back in town, after the reward is paid, a Member holding a grievance is consulted (Plan finished) and decides whether to stay or leave. Staying wipes the grievance. Leaving keeps it as the memory of why the Member left (decision 13).
+- Leaving is the Member's own Action, not a request. It takes everything it carries and its share of the Purse: the Purse divided by the number of Members before it leaves, rounded down (decision 14).
+- In the slice, a Member that leaves stays a lone Adventurer, and a Party left with fewer than 4 Members stays incomplete. Joining, hiring and merging are decided rules for a later slice (decision 15).
+- Death ends membership at once, by a rule of the world, and the dead Member's pack passes to its Group (decision 16).
+
+**Boss and Contests**
+
+- When a Boss falls in a Fight, its Horde fights on and does not flee. If any of it survives, it chooses a new Boss after the Fight (decision 17).
+- In a Contest over a Thing, a Group rolls with its best following Member's bonus for that check, with ties going to the lowest id (decision 18).
+
+**Additions to the Being contract**
+
+```ts
+type Question = ...
+  | { kind: 'vote'; group: BeingId; options: Decision[] }      // a Group asks a Member's pick
+type Decision = { reason: Reason } & (...
+  | { kind: 'follow'; group: BeingId; resolve: Urgency }       // a Plan with no steps of its own
+  | { kind: 'pick'; option: number })                          // the answer to a vote
+```
+
+A pick outside the options breaks the contract and fails the run, as answers that miss a request do.
+
+The glossary was updated as each term settled:
+- Plan gains following.
+- Group's Mind is chosen when the Group forms.
+- Contest also chooses who leads a Group.
+- Tick gains the vote.
+- Member can also leave by dying.
+- Horde fights on when its Boss falls.
+- Grievance is a new term.
+- Two new relationships: dying, and leaving with a share.
+
+The "Being contract" and "Tick settlement" Answers and ADR 0002 were amended to match.
+
+**Handed on**
+
+- To "Fight as a Thing":
+  - Between Rounds, fleeing is the Group's vote, and no Member flees alone.
+  - A leaderless Horde fights on.
+  - A Party whose leader falls mid-Fight runs its leader Contest from its own stream.
+  - A dead Member's pack passes to its Group. Only what a wiped-out Group carried is left for the Fight's outcome.
+  - In a Fight, a Group's check uses its best Member's bonus.
+- To "UI seam snapshot": each Group's strategy and leader, the Members following it, grievances and lone Adventurers. Whether votes and their Reasons feed the chronicle.
+- To "Knowledge in the slice": whether a Group's Members share Knowledge, since each Member votes from its own.
+- To "Slice acceptance": scenario tests for a tied vote going to the leader, and for a grievance ending in a Member leaving with its share.
 
 ## Comments
 
