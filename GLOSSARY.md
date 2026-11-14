@@ -94,6 +94,10 @@ _Avoid_: Guild (one kind of Faction), Party (that is adventurers), Estate
 A **Being** that belongs to a **Group**. It keeps its own **Mind** and may break off from the Group's **Plan**, but it joins or leaves only by an explicit **Action** (join, leave, expel). A Being may be a Member of several Groups, such as a **Worker** of a **Business** who is also in a **Faction**.
 _Avoid_: Child, Part
 
+**Grievance**:
+What a **Member** holds against its **Group** for the serious votes it lost on an adventure, each kept with the **Reason** it gave. Back in town the Member stays, which wipes it, or leaves, and then keeps it as the memory of why.
+_Avoid_: Grudge, Resentment
+
 **Purse**:
 The gold a **Being** has, part of its state. Every Being has one: a **Party**'s is shared by its **Members**, and a **Business**'s is not its **Proprietor**'s.
 _Avoid_: Wallet, Till, Funds
