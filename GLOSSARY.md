@@ -107,7 +107,7 @@ A **Town**'s **Purse**, named apart because who may spend it is a matter for its
 _Avoid_: Coffers, Public purse
 
 **Knowledge**:
-What a **Being** believes about the world beyond its own state: what it sees where it is and what it learned before, which may be out of date or wrong. Its **Nature** and **Mind** read only its state and its Knowledge, never the world itself.
+What a **Being** believes about the world beyond its own state: for each **Thing**, Being and place it knows of, what it last learned of it and the **Tick** that was true. It learns by seeing everything at its own **Milestone**, from the outcome of every **Action** it took part in, from what stands at the Things it owns, and from what a Thing such as a **Contract** carries. Knowledge goes out of date when nothing renews it; it may also be wrong, though nothing yet makes it so. Its **Nature** and **Mind** read only its state and its Knowledge, never the world itself.
 _Avoid_: Perception, View, World state
 
 **Owner**:
@@ -253,6 +253,8 @@ The squares a creature controls on the battlefield. In the 2024 rules a Huge cre
 - A **Long rest** broken by any other **Action** starts over; the hours rested before count as a **Short rest**.
 - A **Member** that dies stops being one at once, and what it carried passes to its **Group**.
 - A **Member** that leaves its **Group** takes what it carries and its share of the Group's **Purse**: the Purse divided by the number of Members, rounded down.
+- A **Group** and its **Members** pool their **Knowledge**, and every Member knows its Group's state.
+- **Knowledge** passed from one **Being** to another keeps the **Tick** it was first true, so it never looks fresher than it is; of two things learned about the same **Thing**, the newer wins.
 
 ### Current game
 

@@ -11,3 +11,5 @@ How long does travelling from one Milestone to the next take, in Ticks? Decide w
 ## Comments
 
 From [Tick settlement](03-tick-settlement.md): travel is a lasting Action taken one Tick at a time. A Being's place on the Road is real state, and a Being that breaks off is left where it stands.
+
+From [Knowledge in the slice](06-knowledge-in-the-slice.md): a Being sees everything at its own Milestone and nothing beyond. Decide what a Being between two Milestones sees.
