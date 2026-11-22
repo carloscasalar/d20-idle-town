@@ -170,6 +170,22 @@ _Avoid_: Route, Path
 A point on a **Road** a fixed travel time from the one before it; the town and everything in it stand at Milestone 0. Holdings whose workers live in town stand close in; farther out a Holding needs buildings, supply and guards of its own, and the most dangerous Lairs lie farthest.
 _Avoid_: Dot, Waypoint, Stage
 
+**Bloodied**:
+A **Being** at half or less of its maximum hit points. A rule of the world, whatever its **Mind**.
+
+**Hit Dice**:
+An **Adventurer**'s pool of healing dice, as many as its level. Spending them at a **Short rest** is its **Mind**'s choice; every spent die returns at a **Long rest**.
+
+**Short rest**:
+An **Action** of one **Tick** that a **Party** may choose, in which its **Adventurers** spend **Hit Dice** to recover hit points. The hours of a broken **Long rest** count as one.
+_Avoid_: Breather, Pause
+
+**Long rest**:
+An **Action** of eight **Ticks** that restores the hit points and all the **Hit Dice** of every living **Adventurer** taking it. Taken in an inn, or under the open sky when there is no room.
+
+**Healing potion**:
+A **Thing** that restores hit points to the **Being** who drinks it or receives it from a companion. It comes in four tiers (basic, greater, superior, supreme), healing 2d4+2, 4d4+4, 8d4+8 and 10d4+20. Who drinks which tier, and when, is a **Mind**'s choice.
+
 ### Current game
 
 **Company**:
