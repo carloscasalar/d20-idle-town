@@ -11,3 +11,5 @@ What proves the slice works? Decide the scenario tests (with scripted Minds) and
 ## Comments
 
 From [Groups in the slice](05-groups-in-the-slice.md): candidate scenario tests are a tied `majority` vote going to the leader's pick, a leader Contest won by different best skills, and a grievance from serious lost votes ending in a Member leaving in town with its pack and its share of the Purse.
+
+From [UI seam snapshot](09-ui-seam-snapshot.md): the snapshot drops today's `stats` counters. Decide which counters, if any, the acceptance needs. Each event's `subjects` lets a test check an event without parsing its text.

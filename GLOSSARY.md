@@ -147,12 +147,16 @@ A choice a **Mind** makes when it is consulted, together with its **Reason**.
 _Avoid_: Choice, Output
 
 **Reason**:
-The short sentence a **Mind** gives for a **Decision**, such as "raise taxes: the treasury cannot pay the watch". It explains a Being's behaviour and feeds the chronicle.
+The short sentence a **Mind** gives for a **Decision**, such as "raise taxes: the treasury cannot pay the watch". It explains a Being's behaviour to the player, but only outcomes reach the **Chronicle**.
 _Avoid_: Rationale, Explanation
 
 **Journal**:
 The record of every **Decision** of a run. Each entry records one consultation of a **Mind**: the **Tick**, the **Being**, the question, the **Needs** and **Knowledge** the Mind saw, and the Decision with its **Reason**. Replaying a run reads each Decision from the Journal instead of consulting a Mind that may not decide the same way twice, and fails at once if the run no longer matches it.
 _Avoid_: Log, Chronicle (the chronicle is what the player reads)
+
+**Chronicle**:
+The notable outcomes of a run that the player reads, such as a Contract completed or failed, a death, a Party wiped out or a Holding lost. It is not the record of every **Decision**: that is the **Journal**.
+_Avoid_: Log, History
 
 **Thing**:
 Something in the world with state and rules but no will of its own, such as a building, a Holding, a Lair, a Contract or an item.
