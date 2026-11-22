@@ -119,7 +119,7 @@ Two or more **Beings** attempting, in the same tick, peaceful **Actions** on one
 _Avoid_: Conflict, Race
 
 **Contest**:
-A roll between **Beings**, to settle a **Claim** or to choose who leads a **Group**. In a Claim each rolls the check the **Action** calls for: Stealth to slip in first, Athletics to grab, and so on. To lead, each rolls its own best skill. The world rolls it from the dice for that tick of the Thing or Group at stake, in a fixed order, so the order Beings are asked never changes it.
+A roll between **Beings**, to settle a **Claim**, to choose who leads a **Group**, or to choose which of several attackers fights a target first. In a Claim each rolls the check the **Action** calls for: Stealth to slip in first, Athletics to grab, and so on. To lead, each rolls its own best skill. The world rolls it from the dice for that tick of the Thing or Group at stake, in a fixed order, so the order Beings are asked never changes it.
 _Avoid_: Tie-break, Opposed roll
 
 **Resolve**:
@@ -127,12 +127,16 @@ The **Urgency** at which another **Need** makes a **Being** break off its **Plan
 _Avoid_: Threshold, Breaking point
 
 **Tick**:
-One hour of world time. Each tick every **Being**'s **Nature** derives its needs afresh and the Being takes the next step of its **Plan**; its **Mind** is consulted only when it has no Plan, a step fails, it learns something new about a **Thing** its Plan relies on, requests reach it as an **Owner**, its **Group** asks its vote, or a need meets its **Resolve**. The world then settles every Action of the tick in fixed phases, and what comes of them reaches each Mind only in the next tick.
+One hour of world time. Each tick every **Being**'s **Nature** derives its needs afresh and the Being takes the next step of its **Plan**; its **Mind** is consulted only when it has no Plan, a step fails, it learns something new about a **Thing** its Plan relies on, requests reach it as an **Owner**, its **Group** asks its vote, a need meets its **Resolve**, or, inside a **Fight**, a **Round** ends. The world then settles every Action of the tick in fixed phases, and what comes of them reaches each Mind only in the next tick.
 _Avoid_: Turn, Round (those belong to combat)
 
 **Fight**:
-A **Thing** the world sets up to resolve a fight **Action**, played round by round by the combat engine, which keeps every tactical choice inside a **Round**.
+A **Thing** the world sets up when the target of an attack resists, played round by round by the combat engine, which keeps every tactical choice inside a **Round**. It begins and ends within the **Tick** it is set up in, with one **Being** or **Group** on each side. When several Beings attack the same target in one tick, they race for it in a **Contest**, and a tie becomes a **Standoff**; whoever loses learns the outcome next tick and decides again.
 _Avoid_: Battle, Combat (in prose)
+
+**Standoff**:
+What follows when several **Beings** racing to attack the same target reach it at the same moment. Each tries to make the others stand aside by intimidating, persuading or deceiving them, against their Insight. If exactly one prevails, it fights the target. Otherwise nobody attacks that **Tick**.
+_Avoid_: Stand-off, Face-off
 
 **Round**:
 One exchange of a **Fight**, below the **Tick**. Between Rounds each side reaches a decision point: its **Nature** derives needs from the Fight and its **Mind** chooses who drinks, whether to flee or to go on.

@@ -23,7 +23,7 @@ The world settles a Tick in fixed phases. In every phase, Beings, Owners and Thi
 4. **Owners act.** An Owner's own Actions on its own Things settle first, and it asks nobody (decision 2).
 5. **Requests.** Any request that is already impossible fails at once and its Owner is not consulted. Each Owner is consulted once more, with every request still standing about its Things together (a `requests` Question, the next consultation number in the Journal). Its answers apply in turn. Accepting more requests than a Thing allows breaks the being contract and fails the run (decision 3). How many requests a Thing allows is that Thing's own rule: one Party per Contract.
 6. **Contests.** A Thing with no Owner and more attempts than it allows is settled by a Contest. Each Being rolls the check the Action calls for. Contestants roll in id order from the Thing's own stream for that Tick, seeded from the run seed, the Tick and the Thing's id, and a tie rerolls among those tied (decision 4). A single attempt just happens.
-7. **Force.** A hostile Action (occupying, attacking, stealing) is never a request. It happens unless someone there resists, and resisting sets up a Fight (decision 1). A Fight rolls from its own stream.
+7. **Force.** A hostile Action (occupying, attacking, stealing) is never a request. It happens unless someone there resists, and resisting sets up a Fight (decision 1). A Fight rolls from its own stream. The target of an attack always resists. Several attackers of one target race for it in the Contests phase first, and the Fight plays out wholly here ([Fight as a Thing](07-fight-as-a-thing.md)).
 8. **Lasting and free Actions** advance one Tick (decision 6). A Long rest broken by any other Action starts over. The hours rested before the break count as a Short rest (decision 5).
 9. **Things' own rules** run. For example, a Holding earns income for its Owner while it is safe.
 10. **Outcomes.**
@@ -31,7 +31,7 @@ The world settles a Tick in fixed phases. In every phase, Beings, Owners and Thi
     - A lasting Action still in progress leaves the Plan at that step.
     - A failure, whether refused, contest-lost or impossible, is kept for the Mind at the start of the next Tick.
 
-Within one Tick a Being's Mind is consulted at most once in Decide, once for each Group that asks its vote (also in Decide), and once as an Owner in Requests. The vote was added by [Groups in the slice](05-groups-in-the-slice.md). Nothing in settlement consults a Mind again. What settlement changes reaches each Mind in the next Tick, as a failed step or as Knowledge.
+Within one Tick a Being's Mind is consulted at most once in Decide, once for each Group that asks its vote (also in Decide), and once as an Owner in Requests. The vote was added by [Groups in the slice](05-groups-in-the-slice.md). Nothing else in settlement consults a Mind, except inside a Fight: a `round` Question between Rounds and a `tend` Question after it, added by [Fight as a Thing](07-fight-as-a-thing.md). What settlement changes reaches each Mind in the next Tick, as a failed step or as Knowledge.
 
 Prototype: [tick-settlement.html](../prototypes/tick-settlement.html), a throwaway file. Its walkthroughs show every phase. Its Q5 defaults to resuming a broken rest, which decision 5 replaces.
 

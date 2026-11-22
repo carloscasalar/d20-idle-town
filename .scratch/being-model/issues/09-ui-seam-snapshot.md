@@ -11,3 +11,5 @@ What do the new core's snapshot and event stream hold for the slice? Keep the sh
 ## Comments
 
 From [Groups in the slice](05-groups-in-the-slice.md): the snapshot may need each Group's strategy (`leader`, `majority`), its leader, the Members following it, each Member's grievance, and lone Adventurers who left their Party. Decide too whether votes and their Reasons feed the chronicle.
+
+From [Fight as a Thing](07-fight-as-a-thing.md): a Fight plays out within one Tick and leaves its narration lines, any Standoff, and each side's `round` and `tend` Decisions with their Reasons. Decide which of these feed the chronicle.

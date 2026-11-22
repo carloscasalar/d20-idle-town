@@ -31,7 +31,8 @@ type Question =                   // one way in; kinds will grow
       failure?: Failure; metBy?: Need; plan?: Plan }
   | { kind: 'requests'; requests: Request[] }       // as Owner
   | { kind: 'vote'; group: BeingId; options: Decision[] }   // a Group asks a Member's pick (Groups in the slice)
-  // later: a decision point between Rounds (Fight as a Thing)
+  | { kind: 'round'; fight: ThingId }               // between Rounds (Fight as a Thing)
+  | { kind: 'tend'; fight: ThingId }                // after a Fight, for dying Members (Fight as a Thing)
 type Failure = { action: Action; how: 'refused' | 'contest-lost' | 'impossible'; why: string }
 
 type Decision = { reason: Reason } & (
@@ -64,6 +65,8 @@ Prototype: [being-contract.html](../prototypes/being-contract.html), a throwaway
 The glossary (Need, Urgency, Plan, Resolve, Tick) and ADR 0002's list of reasons to consult a Mind were updated to match.
 
 Amended by [Groups in the slice](05-groups-in-the-slice.md): Question gains `vote`, and Decision gains `follow` (`{ kind: 'follow'; group; resolve }`, a Plan with no steps of its own, carried by the Group's Actions) and `pick` (`{ kind: 'pick'; option }`, the answer to a vote). A pick outside the options breaks the contract.
+
+Amended by [Fight as a Thing](07-fight-as-a-thing.md): Question gains `round` and `tend`, Decision gains `round` (drinks and flee) and `tend` (means per dying Member), and the attack Action carries a Standoff approach. A drink or means that cannot happen breaks the contract.
 
 ## Comments
 
