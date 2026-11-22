@@ -1,7 +1,7 @@
 # Milestone travel time
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by: 03
 
 ## Question
